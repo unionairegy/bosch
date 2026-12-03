@@ -438,14 +438,14 @@
     .btn-wa:hover { background: #1ebc57; }
 
     .section {
-      padding: 65px 20px;
+      padding: 60px 20px;
       max-width: 1100px;
       margin: auto;
     }
     .section-title {
       text-align: center;
       font-size: 1.85rem;
-      margin-bottom: 36px;
+      margin-bottom: 34px;
       color: var(--secondary);
       position: relative;
       font-weight: 800;
@@ -550,87 +550,6 @@
       background: var(--primary-dark);
     }
 
-    /* جدول أكواد الأعطال المنظم (14 كود) */
-    .table-container {
-      overflow-x: auto;
-      margin-top: 20px;
-      background: #fff;
-      border-radius: 12px;
-      border: 1px solid var(--border-light);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
-    }
-    .fault-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 720px;
-      text-align: right;
-    }
-    .fault-table th, .fault-table td {
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--border-light);
-      font-size: 0.93rem;
-      vertical-align: top;
-    }
-    .fault-table th {
-      background: var(--secondary);
-      color: #fff;
-      font-weight: 700;
-    }
-    .fault-table tbody tr:nth-child(even) {
-      background: #f8fafc;
-    }
-    .code-pill {
-      display: inline-block;
-      background: #fff1f2;
-      color: var(--primary-dark);
-      border: 1px solid #fecdd3;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-weight: 800;
-      font-size: 0.85rem;
-    }
-
-    .bosch-stop-box {
-      margin-top: 20px;
-      background: #fff1f2;
-      border: 1px solid #fecdd3;
-      border-right: 4px solid var(--primary);
-      border-radius: 10px;
-      padding: 16px 20px;
-    }
-    .bosch-stop-box h4 {
-      color: var(--primary-dark);
-      font-size: 1.02rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-    .bosch-stop-box p {
-      color: #881337;
-      font-size: 0.92rem;
-    }
-
-    .bosch-field-grid {
-      margin-top: 16px;
-      background: #ffffff;
-      border: 1px solid var(--border-light);
-      border-right: 4px solid var(--secondary);
-      border-radius: 10px;
-      padding: 18px 20px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-    }
-    .bosch-field-card h4 {
-      color: var(--secondary);
-      font-size: 0.98rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-    .bosch-field-card p {
-      color: #475569;
-      font-size: 0.91rem;
-    }
-
     /* سكشن الفورم الداكن */
     .form-section-dark {
       background: var(--dark-form-bg);
@@ -718,6 +637,141 @@
       background: var(--primary-dark);
     }
 
+    /* جدول أكواد الأعطال المنظم (14 كود) */
+    .table-container {
+      overflow-x: auto;
+      margin-top: 20px;
+      background: #fff;
+      border-radius: 12px;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+    .fault-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+      text-align: right;
+    }
+    .fault-table th, .fault-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 0.93rem;
+      vertical-align: top;
+    }
+    .fault-table th {
+      background: var(--secondary);
+      color: #fff;
+      font-weight: 700;
+    }
+    .fault-table tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    .code-pill {
+      display: inline-block;
+      background: #fff1f2;
+      color: var(--primary-dark);
+      border: 1px solid #fecdd3;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+
+    .bosch-stop-box {
+      margin-top: 20px;
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      border-right: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .bosch-stop-box h4 {
+      color: var(--primary-dark);
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .bosch-stop-box p {
+      color: #881337;
+      font-size: 0.92rem;
+    }
+
+    .bosch-field-grid {
+      margin-top: 16px;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-right: 4px solid var(--secondary);
+      border-radius: 10px;
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .bosch-field-card h4 {
+      color: var(--secondary);
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .bosch-field-card p {
+      color: #475569;
+      font-size: 0.91rem;
+    }
+
+    .nap-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      border: 1px solid var(--border-light);
+      margin-top: 20px;
+    }
+    .nap-item {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 1.05rem;
+    }
+    .map-container {
+      width: 100%;
+      height: 380px;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 25px;
+      border: 1px solid var(--border-light);
+    }
+
+    /* بلوكات الأحياء (تاجز) تحت الخريطة */
+    .districts-card-box {
+      background: #fff;
+      border-radius: 14px;
+      padding: 28px 24px;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+    .districts-card-box > p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .districts-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      list-style: none;
+    }
+    .districts-tags li {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      color: var(--secondary);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
     /* FAQ */
     .faq-container {
       max-width: 880px;
@@ -746,29 +800,6 @@
       font-size: 0.95rem;
       color: #475569;
       line-height: 1.75;
-    }
-
-    .nap-box {
-      background: #fff;
-      border-radius: 12px;
-      padding: 30px;
-      border: 1px solid var(--border-light);
-      margin-top: 30px;
-    }
-    .nap-item {
-      margin-bottom: 15px;
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 1.05rem;
-    }
-    .map-container {
-      width: 100%;
-      height: 380px;
-      border-radius: 12px;
-      overflow: hidden;
-      margin-top: 25px;
-      border: 1px solid var(--border-light);
     }
 
     footer {
@@ -874,7 +905,8 @@
   <header>
     <div class="brand-title">توكيل صيانه بوش</div>
     <div class="header-actions">
-      <a href="#bosch-error-codes" class="btn-header-wa" style="background: var(--secondary);">أكواد أعطال بوش</a>
+      <a href="#booking-form-section" class="btn-header-wa" style="background: var(--secondary);">تسجيل بلاغ</a>
+      <a href="#bosch-error-codes" class="btn-header-wa" style="background: #334155;">أكواد أعطال بوش</a>
       <a href="https://wa.me/201156174546" class="btn-header-wa" target="_blank" rel="noopener">
         💬 واتساب
       </a>
@@ -917,8 +949,8 @@
     </div>
   </section>
 
+  <!-- خطوات البلاغ وكروت الخدمات -->
   <section class="section">
-    <!-- خطوات البلاغ -->
     <h2 class="section-title">كيف يتم البلاغ؟</h2>
     <div class="workflow-steps">
       <div class="step-box">
@@ -943,7 +975,6 @@
       </div>
     </div>
 
-    <!-- كروت الخدمات بنفس شكل كروت كريازي ويونيون اير -->
     <h2 class="section-title">أجهزة بوش المشمولة بالصيانة المنزلية</h2>
     <div class="services-grid">
       <article class="service-card">
@@ -1018,195 +1049,9 @@
         <a href="#booking-form-section" class="card-btn">طلب صيانة فرن أو مسطح بوش</a>
       </article>
     </div>
-
-    <!-- جدول أكواد أعطال بوش (14 كود) + التحذير + الإرشادات الخاصة ببوش -->
-    <div id="bosch-error-codes">
-      <h2 class="section-title" style="margin-top: 60px;">أكواد أعطال أجهزة بوش وطرق إصلاحها</h2>
-      <div class="table-container">
-        <table class="fault-table">
-          <thead>
-            <tr>
-              <th>الجهاز</th>
-              <th>رمز الكود</th>
-              <th>دلالة العطل في الجهاز</th>
-              <th>خطوات الفحص والمعالجة</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>غسالة بوش</strong></td>
-              <td><span class="code-pill">E18 / F18</span></td>
-              <td>عدم تصريف المياه أو تأخر طردها في نهاية البرنامج</td>
-              <td>تنظيف فلتر الطلمبة، فحص خرطوم الصرف، واختبار مضخة الطرد</td>
-            </tr>
-            <tr>
-              <td><strong>غسالة بوش</strong></td>
-              <td><span class="code-pill">E17 / F17</span></td>
-              <td>تأخر دخول المياه أو ضعف ضغط التغذية عن المعدل المطلوب</td>
-              <td>التأكد من فتح محبس المياه، فحص صمام الدخول، ومراجعة حساس المستوى</td>
-            </tr>
-            <tr>
-              <td><strong>غسالة بوش</strong></td>
-              <td><span class="code-pill">E23</span></td>
-              <td>وصول مياه إلى قاعدة الحماية السفلية وتفعيل مانع التسرب</td>
-              <td>فصل الكهرباء، تحديد مصدر التسرب الداخلي، وتجفيف الحوض وفحص الوصلات</td>
-            </tr>
-            <tr>
-              <td><strong>غسالة بوش</strong></td>
-              <td><span class="code-pill">E20 / E21</span></td>
-              <td>مشكلة في دائرة التسخين أو استشعار حرارة المياه والموتور</td>
-              <td>قياس مقاومة الهيتر وحساس الحرارة وفحص الكارتة وتوصيلات المحرك</td>
-            </tr>
-            <tr>
-              <td><strong>غسالة بوش</strong></td>
-              <td><span class="code-pill">E16</span></td>
-              <td>عدم إغلاق باب الغسالة بالشكل الصحيح أو خلل قفل الباب</td>
-              <td>مراجعة غلق الباب ومفصلاته واختبار لوك الباب ودائرته</td>
-            </tr>
-            <tr>
-              <td><strong>غسالة أطباق بوش</strong></td>
-              <td><span class="code-pill">E09</span></td>
-              <td>خلل في دائرة تسخين المياه داخل غسالة الأطباق</td>
-              <td>قياس عنصر التسخين الداخلي وفحص التوصيلات والريليه على الكارتة</td>
-            </tr>
-            <tr>
-              <td><strong>غسالة أطباق بوش</strong></td>
-              <td><span class="code-pill">E15</span></td>
-              <td>تراكم مياه في حوض الأمان السفلي نتيجة تسريب داخلي</td>
-              <td>فحص وصلات الخراطيم والحوض ومصدر التسريب وإعادة ضبط الحماية</td>
-            </tr>
-            <tr>
-              <td><strong>غسالة أطباق بوش</strong></td>
-              <td><span class="code-pill">E24 / E25</span></td>
-              <td>بطء أو توقف صرف المياه من حوض غسالة الأطباق</td>
-              <td>تنظيف الفلاتر ومجرى الصرف وفحص طلمبة الطرد وغطائها</td>
-            </tr>
-            <tr>
-              <td><strong>ثلاجة بوش</strong></td>
-              <td><span class="code-pill">E01 / E02</span></td>
-              <td>خلل في قراءة حساس درجات الحرارة بالكابينة أو الفريزر</td>
-              <td>قياس مقاومة الحساسات ومراجعة الأسلاك واستبدال الحساس التالف</td>
-            </tr>
-            <tr>
-              <td><strong>ثلاجة بوش</strong></td>
-              <td><span class="code-pill">dF / E06</span></td>
-              <td>عدم انتظام إذابة الثلج وتراكم الجليد على المبخر</td>
-              <td>فحص سخان الإذابة والفيوز الحراري وحساس التبريد ومجرى الصرف</td>
-            </tr>
-            <tr>
-              <td><strong>ديب فريزر بوش</strong></td>
-              <td><span class="code-pill">AL / HI</span></td>
-              <td>ارتفاع درجة الحرارة داخل الديب فريزر عن الحد المضبوط</td>
-              <td>التأكد من غلق الباب بإحكام وفحص المروحة والضاغط ودائرة التبريد</td>
-            </tr>
-            <tr>
-              <td><strong>مجفف ملابس بوش</strong></td>
-              <td><span class="code-pill">E63 / F09</span></td>
-              <td>مشكلة في دائرة تسخين الهواء أو استشعار الحرارة بالمجفف</td>
-              <td>قياس هيتر التجفيف وحساسات الحرارة وفحص مسارات الكارتة</td>
-            </tr>
-            <tr>
-              <td><strong>مجفف ملابس بوش</strong></td>
-              <td><span class="code-pill">E11</span></td>
-              <td>امتلاء خزان المياه المكثفة أو إعاقة تصريف الرطوبة</td>
-              <td>تفريغ خزان التكثيف أو تسليك مسار الصرف وفحص الطلمبة</td>
-            </tr>
-            <tr>
-              <td><strong>أفران ومسطحات بوش</strong></td>
-              <td><span class="code-pill">E05 / Er22</span></td>
-              <td>عدم استقرار حرارة الفرن أو ارتفاع حرارة المسطح ولوحة التحكم</td>
-              <td>فحص حساس الحرارة والتهوية ودائرة التحكم قبل إعادة التشغيل</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="bosch-stop-box">
-        <h4>إجراء أمان فوري قبل محاولة التشغيل</h4>
-        <p>إذا ظهر شرر كهربائي، أو إحساس بلسعة كهرباء على هيكل الجهاز، أو ريحة شياط أو غاز، افصل الكهرباء أو الغاز من المصدر فوراً ولا تعِد تشغيل الجهاز لحين فحص الدائرة والـ Aquastop أو التوصيلات من فني متخصص.</p>
-      </div>
-
-      <div class="bosch-field-grid">
-        <div class="bosch-field-card">
-          <h4>تأثير الكهرباء والمنظفات في أجهزة بوش</h4>
-          <p>غسالات وغسالات أطباق ومجففات بوش حساسة لجودة المسحوق والكهرباء؛ زيادة الرغوة أو استخدام مسحوق عادي في غسالة أوتوماتيك أو إنفيرتر قد يسبب أخطاء صرف أو اهتزاز، فاختبار دورة شطف أو فصل التيار دقائق يوضح الفرق قبل طلب الزيارة.</p>
-        </div>
-        <div class="bosch-field-card">
-          <h4>ترتيب الفحص في مصر الجديدة والقاهرة والجيزة</h4>
-          <p>عند التواصل من مصر الجديدة أو صلاح سالم أو باقي أحياء القاهرة والجيزة، جهّز رقم الكود الظاهر على الشاشة ووصف صوت أو مظهر العطل عشان يتم تجهيز أدوات القياس والقطع المناسبة لسلسلة الجهاز.</p>
-        </div>
-      </div>
-    </div>
   </section>
 
-  <!-- الأسئلة الشائعة FAQ (15 سؤال) -->
-  <section id="bosch-faq" class="section" style="background: #f1f5f9; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
-    <h2 class="section-title">الأسئلة الشائعة حول صيانة بوش</h2>
-    <div class="faq-container">
-      <div class="faq-item">
-        <div class="faq-question">هل تتم أعمال الإصلاح داخل المنزل؟</div>
-        <div class="faq-answer">نعم، كافة عمليات الكشف الفني وتغيير الأجزاء التالفة تتم بالكامل داخل منزل العميل دون الحاجة لنقل الجهاز نهائياً.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">كم يستغرق وصول فريق الصيانة؟</div>
-        <div class="faq-answer">يتم توجيه أقرب فني متواجد بنطاق منطقتك خلال ساعات قليلة من تسجيل البلاغ لتحديد العطل وبدء الإصلاح في نفس اليوم.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">كيف يتم التعامل مع أعطال كروت وشاشات بوش؟</div>
-        <div class="faq-answer">نعتمد على فنيين متخصصين في صيانة الدوائر الإلكترونية وكروت الإنفيرتر بأحدث أجهزة الفحص الرقمية.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">ما هي النطاقات الجغرافية التي تغطونها؟</div>
-        <div class="faq-answer">نغطي كافة أحياء ومناطق القاهرة والجيزة بسيارات صيانة متنقلة ومجهزة بالكامل.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">هل يتم فحص كفاءة العزل الكهربائي للجهاز؟</div>
-        <div class="faq-answer">نعم، يتضمن بروتوكول الصيانة قياس المقاومة الأرضية والعزل للتأكد من عدم وجود أي تسريب كهربائي بهيكل الجهاز.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">ما الإجراء المتبع عند ظهور رمز عطل في الشاشة؟</div>
-        <div class="faq-answer">يقوم الفني بتوصيل جهاز الفحص الرقمي لقراءة السجل التاريخي لأكواد الأعطال المخزنة في الذاكرة لتحديد موضع العطل بدقة.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">هل يتم توفير قطع غيار متوافقة لموديلات بوش القديمة والحديثة؟</div>
-        <div class="faq-answer">نعم، نوفر تشكيلة واسعة من القطع البديلة المناسبة لمختلف إصدارات سلسلة بوش من الفئة 4 وحتى الفئة 8.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">هل تقدمون خدمات الكشف على تسريب غاز الفريون؟</div>
-        <div class="faq-answer">نستخدم أجهزة كشف إلكترونية وحقن النيتروجين المضغوط لاكتشاف أدق مسامات تسريب الفريون ومعالجتها قبل إعادة الشحن.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">كيف يمكنني تأكيد حجز موعد الزيارة؟</div>
-        <div class="faq-answer">يمكنك تسجيل البيانات من خلال نموذج البلاغ بالصفحة ليصل لمشرف الصيانة، أو الاتصال مباشرة برقم الطوارئ المتاح.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">ما هي مواعيد استقبال بلاغات الأعطال؟</div>
-        <div class="faq-answer">نستقبل طلبات الفحص وتسجيل البلاغات يومياً من الساعة 09:00 صباحاً وحتى الساعة 11:00 مساءً.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">لماذا تتوقف غسالة بوش أحياناً قبل بدء العصر؟</div>
-        <div class="faq-answer">قد يتوقف العصر عند عدم توزيع الملابس بالتساوي داخل الحلة، أو وجود عائق في طلمبة الصرف، أو خلل في حساس السرعة ولوحة التحكم.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">ما أسباب ضعف التبريد في ثلاجة بوش نوفروست؟</div>
-        <div class="faq-answer">يرجع ضعف التبريد غالباً إلى تراكم الجليد على المبخر، أو تلف سخان وحساس الإذابة، أو توقف المروحة، أو نقص شحنة الفريون أو خلل الضاغط.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">كيف أعرف إذا كانت غسالة أطباق بوش تحتاج لفحص الهيتر أو الصرف؟</div>
-        <div class="faq-answer">عدم سخونة المياه أو بقاء ماء في قاع الحوض أو ظهور رموز الأعطال على الشاشة يوضح الحاجة لفحص عنصر التسخين ودائرة الصرف والحساسات.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">هل يمكن فحص مجفف ملابس بوش إذا كان يطيل زمن التجفيف؟</div>
-        <div class="faq-answer">نعم، يتم فحص دائرة التسخين، ومجاري الهواء والمكثف، وحساسات الرطوبة لمعرفة سبب طول دورة التجفيف ومعالجته.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">ماذا أفعل عند ظهور رائحة احتراق أو تسريب ماء من جهاز بوش؟</div>
-        <div class="faq-answer">افصل التيار الكهربائي فوراً ولا تعِد تشغيل الجهاز لحين فحص التوصيلات الكهربائية ومنظومة الحماية من التسرب بواسطة فني متخصص.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- سكشن الفورم الداكن مربوط ببريد ed3mnyit@gmail.com -->
+  <!-- 1. الفورم فوق الأكواد -->
   <section id="booking-form-section" class="form-section-dark">
     <div class="form-wrapper">
       <div class="badge-pill">⚡ استجابة سريعة للقاهرة والجيزة والإسكندرية</div>
@@ -1270,9 +1115,128 @@
     </div>
   </section>
 
-  <!-- قسم للتواصل والخريطة والـ NAP بتطابق الخريطة 100% -->
+  <!-- 2. الأكواد تحت الفورم -->
+  <section id="bosch-error-codes" class="section">
+    <h2 class="section-title">أكواد أعطال أجهزة بوش وطرق إصلاحها</h2>
+    <div class="table-container">
+      <table class="fault-table">
+        <thead>
+          <tr>
+            <th>الجهاز</th>
+            <th>رمز الكود</th>
+            <th>دلالة العطل في الجهاز</th>
+            <th>خطوات الفحص والمعالجة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>غسالة بوش</strong></td>
+            <td><span class="code-pill">E18 / F18</span></td>
+            <td>عدم تصريف المياه أو تأخر طردها في نهاية البرنامج</td>
+            <td>تنظيف فلتر الطلمبة، فحص خرطوم الصرف، واختبار مضخة الطرد</td>
+          </tr>
+          <tr>
+            <td><strong>غسالة بوش</strong></td>
+            <td><span class="code-pill">E17 / F17</span></td>
+            <td>تأخر دخول المياه أو ضعف ضغط التغذية عن المعدل المطلوب</td>
+            <td>التأكد من فتح محبس المياه، فحص صمام الدخول، ومراجعة حساس المستوى</td>
+          </tr>
+          <tr>
+            <td><strong>غسالة بوش</strong></td>
+            <td><span class="code-pill">E23</span></td>
+            <td>وصول مياه إلى قاعدة الحماية السفلية وتفعيل مانع التسرب</td>
+            <td>فصل الكهرباء، تحديد مصدر التسرب الداخلي، وتجفيف الحوض وفحص الوصلات</td>
+          </tr>
+          <tr>
+            <td><strong>غسالة بوش</strong></td>
+            <td><span class="code-pill">E20 / E21</span></td>
+            <td>مشكلة في دائرة التسخين أو استشعار حرارة المياه والموتور</td>
+            <td>قياس مقاومة الهيتر وحساس الحرارة وفحص الكارتة وتوصيلات المحرك</td>
+          </tr>
+          <tr>
+            <td><strong>غسالة بوش</strong></td>
+            <td><span class="code-pill">E16</span></td>
+            <td>عدم إغلاق باب الغسالة بالشكل الصحيح أو خلل قفل الباب</td>
+            <td>مراجعة غلق الباب ومفصلاته واختبار لوك الباب ودائرته</td>
+          </tr>
+          <tr>
+            <td><strong>غسالة أطباق بوش</strong></td>
+            <td><span class="code-pill">E09</span></td>
+            <td>خلل في دائرة تسخين المياه داخل غسالة الأطباق</td>
+            <td>قياس عنصر التسخين الداخلي وفحص التوصيلات والريليه على الكارتة</td>
+          </tr>
+          <tr>
+            <td><strong>غسالة أطباق بوش</strong></td>
+            <td><span class="code-pill">E15</span></td>
+            <td>تراكم مياه في حوض الأمان السفلي نتيجة تسريب داخلي</td>
+            <td>فحص وصلات الخراطيم والحوض ومصدر التسريب وإعادة ضبط الحماية</td>
+          </tr>
+          <tr>
+            <td><strong>غسالة أطباق بوش</strong></td>
+            <td><span class="code-pill">E24 / E25</span></td>
+            <td>بطء أو توقف صرف المياه من حوض غسالة الأطباق</td>
+            <td>تنظيف الفلاتر ومجرى الصرف وفحص طلمبة الطرد وغطائها</td>
+          </tr>
+          <tr>
+            <td><strong>ثلاجة بوش</strong></td>
+            <td><span class="code-pill">E01 / E02</span></td>
+            <td>خلل في قراءة حساس درجات الحرارة بالكابينة أو الفريزر</td>
+            <td>قياس مقاومة الحساسات ومراجعة الأسلاك واستبدال الحساس التالف</td>
+          </tr>
+          <tr>
+            <td><strong>ثلاجة بوش</strong></td>
+            <td><span class="code-pill">dF / E06</span></td>
+            <td>عدم انتظام إذابة الثلج وتراكم الجليد على المبخر</td>
+            <td>فحص سخان الإذابة والفيوز الحراري وحساس التبريد ومجرى الصرف</td>
+          </tr>
+          <tr>
+            <td><strong>ديب فريزر بوش</strong></td>
+            <td><span class="code-pill">AL / HI</span></td>
+            <td>ارتفاع درجة الحرارة داخل الديب فريزر عن الحد المضبوط</td>
+            <td>التأكد من غلق الباب بإحكام وفحص المروحة والضاغط ودائرة التبريد</td>
+          </tr>
+          <tr>
+            <td><strong>مجفف ملابس بوش</strong></td>
+            <td><span class="code-pill">E63 / F09</span></td>
+            <td>مشكلة في دائرة تسخين الهواء أو استشعار الحرارة بالمجفف</td>
+            <td>قياس هيتر التجفيف وحساسات الحرارة وفحص مسارات الكارتة</td>
+          </tr>
+          <tr>
+            <td><strong>مجفف ملابس بوش</strong></td>
+            <td><span class="code-pill">E11</span></td>
+            <td>امتلاء خزان المياه المكثفة أو إعاقة تصريف الرطوبة</td>
+            <td>تفريغ خزان التكثيف أو تسليك مسار الصرف وفحص الطلمبة</td>
+          </tr>
+          <tr>
+            <td><strong>أفران ومسطحات بوش</strong></td>
+            <td><span class="code-pill">E05 / Er22</span></td>
+            <td>عدم استقرار حرارة الفرن أو ارتفاع حرارة المسطح ولوحة التحكم</td>
+            <td>فحص حساس الحرارة والتهوية ودائرة التحكم قبل إعادة التشغيل</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bosch-stop-box">
+      <h4>إجراء أمان فوري قبل محاولة التشغيل</h4>
+      <p>إذا ظهر شرر كهربائي، أو إحساس بلسعة كهرباء على هيكل الجهاز، أو ريحة شياط أو غاز، افصل الكهرباء أو الغاز من المصدر فوراً ولا تعِد تشغيل الجهاز لحين فحص الدائرة والـ Aquastop أو التوصيلات من فني متخصص.</p>
+    </div>
+
+    <div class="bosch-field-grid">
+      <div class="bosch-field-card">
+        <h4>تأثير الكهرباء والمنظفات في أجهزة بوش</h4>
+        <p>غسالات وغسالات أطباق ومجففات بوش حساسة لجودة المسحوق والكهرباء؛ زيادة الرغوة أو استخدام مسحوق عادي في غسالة أوتوماتيك أو إنفيرتر قد يسبب أخطاء صرف أو اهتزاز، فاختبار دورة شطف أو فصل التيار دقائق يوضح الفرق قبل طلب الزيارة.</p>
+      </div>
+      <div class="bosch-field-card">
+        <h4>ترتيب الفحص في مصر الجديدة والقاهرة والجيزة</h4>
+        <p>عند التواصل من مصر الجديدة أو صلاح سالم أو باقي أحياء القاهرة والجيزة، جهّز رقم الكود الظاهر على الشاشة ووصف صوت أو مظهر العطل عشان يتم تجهيز أدوات القياس والقطع المناسبة لسلسلة الجهاز.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. الخريطة والـ NAP تحت الأكواد -->
   <section id="bosch-contact" class="section">
-    <h2 class="section-title">للتواصل</h2>
+    <h2 class="section-title">للتواصل وخريطة صيانة بوش</h2>
     <div class="nap-box" itemscope itemtype="https://schema.org/LocalBusiness">
       <div class="nap-item">
         <strong>الاسم التجاري:</strong>
@@ -1304,6 +1268,103 @@
           allowfullscreen="" 
           loading="lazy">
         </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. سيكشن الأحياء (تاجز) تحت الخريطة -->
+  <section id="bosch-service-areas" class="section">
+    <h2 class="section-title">مناطق الخدمة وأحياء التغطية</h2>
+    <div class="districts-card-box">
+      <p>نستقبل طلبات صيانة أجهزة بوش في الأحياء والمناطق التالية بالقاهرة والجيزة حسب العنوان وتوافر الفنيين:</p>
+      <ul class="districts-tags" aria-label="أحياء ومناطق خدمة صيانة بوش">
+        <li>مصر الجديدة</li>
+        <li>منشية البكري</li>
+        <li>صلاح سالم</li>
+        <li>مدينة نصر</li>
+        <li>العباسية</li>
+        <li>الوايلي</li>
+        <li>الظاهر ورمسيس</li>
+        <li>وسط البلد</li>
+        <li>المعادي</li>
+        <li>التجمع الخامس</li>
+        <li>التجمع الأول</li>
+        <li>الرحاب</li>
+        <li>مدينتي</li>
+        <li>الدقي</li>
+        <li>المهندسين</li>
+        <li>العجوزة</li>
+        <li>الهرم</li>
+        <li>فيصل</li>
+        <li>الشيخ زايد</li>
+        <li>مدينة 6 أكتوبر</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. الأسئلة الشائعة آخر حاجة في الصفحة -->
+  <section id="bosch-faq" class="section" style="background: #f1f5f9; border-top: 1px solid var(--border-light);">
+    <h2 class="section-title">الأسئلة الشائعة حول صيانة بوش</h2>
+    <div class="faq-container">
+      <div class="faq-item">
+        <div class="faq-question">هل تتم أعمال الإصلاح داخل المنزل؟</div>
+        <div class="faq-answer">نعم، كافة عمليات الكشف الفني وتغيير الأجزاء التالفة تتم بالكامل داخل منزل العميل دون الحاجة لنقل الجهاز نهائياً.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">كم يستغرق وصول فريق الصيانة؟</div>
+        <div class="faq-answer">يتم توجيه أقرب فني متواجد بنطاق منطقتك خلال ساعات قليلة من تسجيل البلاغ لتحديد العطل وبدء الإصلاح في نفس اليوم.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">كيف يتم التعامل مع أعطال كروت وشاشات بوش؟</div>
+        <div class="faq-answer">نعتمد على فنيين متخصصين في صيانة الدوائر الإلكترونية وكروت الإنفيرتر بأحدث أجهزة الفحص الرقمية.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">ما هي النطاقات الجغرافية التي تغطونها؟</div>
+        <div class="faq-answer">نغطي كافة أحياء ومناطق القاهرة والجيزة بسيارات صيانة متنقلة ومجهزة بالكامل.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">هل يتم فحص كفاءة العزل الكهربائي للجهاز؟</div>
+        <div class="faq-answer">نعم، يتضمن بروتوكول الصيانة قياس المقاومة الأرضية والعزل للتأكد من عدم وجود أي تسريب كهربائي بهيكل الجهاز.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">ما الإجراء المتبع عند ظهور رمز عطل في الشاشة؟</div>
+        <div class="faq-answer">يقوم الفني بتوصيل جهاز الفحص الرقمي لقراءة السجل التاريخي لأكواد الأعطال المخزنة في الذاكرة لتحديد موضع العطل بدقة.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">هل يتم توفير قطع غيار متوافقة لموديلات بوش القديمة والحديثة؟</div>
+        <div class="faq-answer">نعم، نوفر تشكيلة واسعة من القطع البديلة المناسبة لمختلف إصدارات سلسلة بوش من الفئة 4 وحتى الفئة 8.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">هل تقدمون خدمات الكشف على تسريب غاز الفريون؟</div>
+        <div class="faq-answer">نستخدم أجهزة كشف إلكترونية وحقن النيتروجين المضغوط لاكتشاف أدق مسامات تسريب الفريون ومعالجتها قبل إعادة الشحن.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">كيف يمكنني تأكيد حجز موعد الزيارة؟</div>
+        <div class="faq-answer">يمكنك تسجيل البيانات من خلال نموذج البلاغ بالصفحة ليصل لمشرف الصيانة، أو الاتصال مباشرة برقم الطوارئ المتاح.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">ما هي مواعيد استقبال بلاغات الأعطال؟</div>
+        <div class="faq-answer">نستقبل طلبات الفحص وتسجيل البلاغات يومياً من الساعة 09:00 صباحاً وحتى الساعة 11:00 مساءً.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">لماذا تتوقف غسالة بوش أحياناً قبل بدء العصر؟</div>
+        <div class="faq-answer">قد يتوقف العصر عند عدم توزيع الملابس بالتساوي داخل الحلة، أو وجود عائق في طلمبة الصرف، أو خلل في حساس السرعة ولوحة التحكم.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">ما أسباب ضعف التبريد في ثلاجة بوش نوفروست؟</div>
+        <div class="faq-answer">يرجع ضعف التبريد غالباً إلى تراكم الجليد على المبخر، أو تلف سخان وحساس الإذابة، أو توقف المروحة، أو نقص شحنة الفريون أو خلل الضاغط.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">كيف أعرف إذا كانت غسالة أطباق بوش تحتاج لفحص الهيتر أو الصرف؟</div>
+        <div class="faq-answer">عدم سخونة المياه أو بقاء ماء في قاع الحوض أو ظهور رموز الأعطال على الشاشة يوضح الحاجة لفحص عنصر التسخين ودائرة الصرف والحساسات.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">هل يمكن فحص مجفف ملابس بوش إذا كان يطيل زمن التجفيف؟</div>
+        <div class="faq-answer">نعم، يتم فحص دائرة التسخين، ومجاري الهواء والمكثف، وحساسات الرطوبة لمعرفة سبب طول دورة التجفيف ومعالجته.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">ماذا أفعل عند ظهور رائحة احتراق أو تسريب ماء من جهاز بوش؟</div>
+        <div class="faq-answer">افصل التيار الكهربائي فوراً ولا تعِد تشغيل الجهاز لحين فحص التوصيلات الكهربائية ومنظومة الحماية من التسرب بواسطة فني متخصص.</div>
       </div>
     </div>
   </section>
